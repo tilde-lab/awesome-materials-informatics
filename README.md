@@ -82,6 +82,7 @@ Contributions are very welcome - please follow the [guidelines](CONTRIBUTING.md)
 - [Ångström AI](https://www.angstrom-ai.com) - Accelerating molecular simulation using generative AI (California, USA).
 - [Atomic Tessellator](https://atomictessellator.com) - Computational chemistry cloud and AI lab from New Zealand.
 - [Azure Quantum Elements](https://quantum.microsoft.com) - Microsoft's Quantum Computing including generative chemistry and accelerated DFT.
+- [ChemeNova](https://chemenova.com) - AI formulation design for specialty chemicals: multi-objective (NSGA-III) green formulation, scale-up simulation and ISO 14067 carbon footprints, also callable as a public MCP server (New Jersey, USA).
 - [Compular](https://compulartech.com) - New materials development cloud from Sweden.
 - [CuspAI](https://www.cusp.ai) - Combat Climate Change with AI-Designed Materials (Cambridge, UK).
 - [Dunia Innovations](https://dunia.ai) - A Berlin-based materials discovery startup (Germany).
