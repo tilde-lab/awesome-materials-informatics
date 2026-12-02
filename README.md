@@ -73,6 +73,7 @@ Contributions are very welcome - please follow the [guidelines](CONTRIBUTING.md)
 - [tilde](https://github.com/tilde-lab/tilde) - **Python** framework for ab initio data repositories. [![Github Stars](https://img.shields.io/github/stars/tilde-lab/tilde?style=social)](https://github.com/tilde-lab/tilde)
 - [XenonPy](https://github.com/yoshida-lab/XenonPy) - A Python library that implements a comprehensive set of machine learning tools for materials informatics. [![Github Stars](https://img.shields.io/github/stars/yoshida-lab/XenonPy?style=social)](https://github.com/yoshida-lab/XenonPy)
 - [xtal2png](https://github.com/sparks-baird/xtal2png) - **Python** package for invertibly representing crystal structures as PNG images for screening state-of-the-art image-processing generative models. [![Github Stars](https://img.shields.io/github/stars/sparks-baird/xtal2png?style=social)](https://github.com/sparks-baird/xtal2png)
+- [Zero-Supercon](https://github.com/sdoygb/Zero-Supercon) - **Python** toolkit turning α²F into T_c with a structure-derived Coulomb pseudopotential, plus a fixed-split benchmark for T_c predictors. [![Github Stars](https://img.shields.io/github/stars/sdoygb/Zero-Supercon?style=social)](https://github.com/sdoygb/Zero-Supercon)
 
 
 ## Cloud simulation platforms and AI startups
