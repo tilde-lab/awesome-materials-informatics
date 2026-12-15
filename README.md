@@ -39,6 +39,7 @@ Contributions are very welcome - please follow the [guidelines](CONTRIBUTING.md)
 - [FireWorks](https://materialsproject.github.io/fireworks) - Workflow engine developed at LBNL (**Python**). [![Github Stars](https://img.shields.io/github/stars/materialsproject/fireworks?style=social)](https://github.com/materialsproject/fireworks)
 - [Granta MI](https://www.grantadesign.com/products/mi) - _Proprietary_ enterprise infrastructure for the materials data.
 - [Grobid superconductors](https://github.com/lfoppiano/grobid-superconductors) - Open source [Grobid](https://github.com/kermitt2/grobid) module for extracting superconductor material and related properties
+- [Horus Runtime](https://github.com/temple-compute/horus-runtime) - Workflow engine that runs YAML pipelines on a laptop or a Slurm cluster, with ready-made MLFF equation-of-state and elastic-constant workflows (**Python**). [![Github Stars](https://img.shields.io/github/stars/temple-compute/horus-runtime?style=social)](https://github.com/temple-compute/horus-runtime)
 - [httk](https://httk.openmaterialsdb.se) - High-throughput toolkit (**Python**). [![Github Stars](https://img.shields.io/github/stars/rartino/httk?style=social)](https://github.com/rartino/httk)
 - [ICMD](https://www.questek.com/software) - A digital materials design platform in the cloud from QuesTek Innovations LLC (_proprietary_).
 - [ioChem-BD](https://www.iochem-bd.org) - Solution to manage computational chemistry Big Data (**Java**).
