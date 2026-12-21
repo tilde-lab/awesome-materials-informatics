@@ -114,6 +114,7 @@ Contributions are very welcome - please follow the [guidelines](CONTRIBUTING.md)
 - [Citrination](https://citrination.com) - AI-Powered Materials Data Platform (partly _proprietary_).
 - [CMR](https://wiki.fysik.dtu.dk/cmr) - Computational Materials Repository (_cf._ **ASE** framework).
 - [COD](https://www.crystallography.net) - Crystallography Open Database (including theoretical database).
+- [ConcreteBench](https://github.com/Elwyn921/ConcreteBench) - Concrete mix proportions and compressive strength: 69,255 independent tests merged from 81 public deposits, each traced to its source (CC BY-NC 4.0).
 - [ESP](http://gurka.fysik.uu.se/ESP) - Electronic Structure Project.
 - [HybriD3 Materials Database](https://materials.hybrid3.duke.edu/) - A comprehensive collection of experimental and computational materials data for crystalline organic-inorganic compounds.
 - [ICSD](https://icsd.products.fiz-karlsruhe.de) - Inorganic Crystal Structure Database (partly _proprietary_).
