@@ -79,6 +79,7 @@ Contributions are very welcome - please follow the [guidelines](CONTRIBUTING.md)
 
 - [Absolidix](https://absolidix.com) - An early preview of the on-demand cloud simulations of materials from **MPDS** (PAULING FILE) with **AiiDA** framework.
 - [AiiDAlab](https://www.materialscloud.org/aiidalab) - Web platform & GUI for AiiDA in the Cloud (_cf._ **AiiDA** framework).
+- [NewScience](https://newscience.ac/discoveries) - Live DOI, arXiv, ChemRxiv, and BibTeX scientific paper and multi-paper portfolio due-diligence engine (NDI v2.5 + 65,887 Crossref Retraction Watch DOIs, Python SDK, Streamable HTTP MCP, and CC BY 4.0 Materials & Chemistry blinded benchmark).
 - [Ångström AI](https://www.angstrom-ai.com) - Accelerating molecular simulation using generative AI (California, USA).
 - [Atomic Tessellator](https://atomictessellator.com) - Computational chemistry cloud and AI lab from New Zealand.
 - [Azure Quantum Elements](https://quantum.microsoft.com) - Microsoft's Quantum Computing including generative chemistry and accelerated DFT.
