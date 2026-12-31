@@ -92,6 +92,7 @@ Contributions are very welcome - please follow the [guidelines](CONTRIBUTING.md)
 - [Materials Square](https://www.materialssquare.com) - Ab initio and CALPHAD simulations cloud (South Korea).
 - [Matlantis](https://matlantis.com) - Accelerated materials discovery platform (Japan). [![GitHub followers](https://img.shields.io/github/followers/matlantis-pfcc?style=social)](https://github.com/matlantis-pfcc)
 - [MatterSeek](https://www.yuyaomatterseek.net/) - Proprietary web platform for AI-assisted materials R&D, supporting forward property prediction and inverse materials design.
+- [NewScience](https://newscience.ac/discoveries) - Live DOI, arXiv, ChemRxiv, and BibTeX scientific paper and multi-paper portfolio due-diligence engine (NDI v2.5 + 65,887 Crossref Retraction Watch DOIs, Python SDK, Streamable HTTP MCP, and CC BY 4.0 Materials & Chemistry blinded benchmark).
 - [Orbital Materials](https://orbitalmaterials.com) - Advanced materials, made with AI (UK).
 - [Periodic Labs](https://periodiclabs.ai) - A new materials AI startup from OpenAI and Google DeepMind (USA and UK).
 - [Radical AI](https://www.radical-ai.com) - Accelerating materials R&D (New York, USA).
