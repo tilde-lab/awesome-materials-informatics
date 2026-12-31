@@ -137,6 +137,7 @@ Contributions are very welcome - please follow the [guidelines](CONTRIBUTING.md)
 - [OQMD](http://oqmd.org) - Open Quantum Materials Database (_cf._ **qmpy** framework).
 - [Phonon database at Kyoto university](http://phonondb.mtl.kyoto-u.ac.jp) - Computational phonon band structures, density of states and thermal properties.
 - [Pitt Quantum Repository](https://pqr.pitt.edu) - Molecular properties predicted from quantum mechanics.
+- [Refractory Metals Data](https://github.com/l396097230-debug/refractory-metals-data) - Open CSV/JSON dataset of Ta, Nb, Mo, W, Re, Ti, Zr, Hf properties (melting point, density, thermal conductivity) with grade cross-reference and weight calculator, CC BY 4.0.
 - [ROD](https://solsa.crystallography.net/rod/) - Raman Open Database.
 - [SuperMat](https://github.com/lfoppiano/SuperMat) - A dataset of superconductors materials
 - [Topological Materials Database](https://www.topologicalquantumchemistry.org) - A Complete Catalogue of High-Quality Topological Materials.
